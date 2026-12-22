@@ -1,0 +1,7 @@
+# .gitignore
+build/
+.DS_Store
+*.bin
+*.idx
+__pycache__/
+.venv/
