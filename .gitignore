@@ -1,7 +1,5 @@
-# .gitignore
-build/
-.DS_Store
-*.bin
-*.idx
-__pycache__/
-.venv/
+data/
+*.fvecs
+*.ivecs
+*.bvecs
+*.tar.gz

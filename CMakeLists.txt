@@ -27,3 +27,6 @@ add_test(NAME test_brute_force COMMAND test_brute_force)
 add_executable(test_ivf tests/test_ivf.cpp)
 target_link_libraries(test_ivf PRIVATE vectorforge_core)
 add_test(NAME test_ivf COMMAND test_ivf)
+
+add_executable(benchmark_runner benchmarks/benchmark_runner.cpp)
+target_link_libraries(benchmark_runner PRIVATE vectorforge_core)
